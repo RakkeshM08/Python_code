@@ -1,0 +1,230 @@
+"""
+1.Write a program to accept the length and breadth of a
+shape and print if they are the same. if they are the same,
+print its a square otherwise its rectangle.
+
+a=int(input("Enter the length :"))
+b=int(input("Enter the Breadth :"))
+if(a==b):
+    print("Square")
+else:
+    print("Rectangle")
+"""
+#ouput
+'''
+Enter the length :7
+Enter the Breadth :7
+Square
+Enter the length :4
+Enter the Breadth :5
+Rectangle
+'''
+"""
+2.Write a program to accept a number and check if its square
+is above 50 or below 50.
+
+a=int(input("Enter the Number :"))
+a**=2
+if a<50:
+    print("Below 50")
+else:
+    print("Above 50")
+"""
+#ouput:
+'''Enter the Number :7
+Below 50
+
+Enter the Number :8
+Above 50
+'''
+"""
+3.Write a program to accept two numbers, subtract
+the two numbers and check if the difference (answer) is 0
+or not
+
+a=int(input("Enter the First Number :"))
+b=int(input("Enter the Second Number :"))
+sub=a-b
+if(sub==0):
+    print("0")
+else:
+    print("not")
+#output
+Enter the First Number :7
+Enter the Second Number :9
+not
+
+Enter the First Number :6
+Enter the Second Number :6
+0
+"""
+"""
+4.Write a program to read the Computer Science
+marks of a studentand print if the student has passed
+or failed. The student has passed if marks is 50 or above
+otherwise failed).
+
+a = int(input("Enter the Computer Science marks : "))
+if(a>=50):
+    print("Passed")
+else:
+    print("Failed")
+
+#output
+Enter the Computer Science marks : 49
+Failed
+
+Enter the Computer Science marks : 78
+Passed
+
+Enter the Computer Science marks : 50
+Passed
+"""
+"""
+5.Write a program to accept a number
+and check if the number is divisible by 10.
+
+a = int(input("Enter the Number:"))
+if(a%10==0):
+    print(a,"is divisible by 10.")
+#output
+Enter the Number:60
+60 is divisible by 10.
+
+Enter the Number:78
+"""
+
+"""
+6.Write a program to take
+a two-digit number and print the biggest digit.
+
+a=int(input("Enter the two Digit Number :"))
+b=a%10
+c=a//10
+if b>c :
+    print(b,"is biggest digit")
+else:
+    print(c,"is biggest digit")
+#output
+Enter the two Digit Number :79
+9  is biggest digit
+
+Enter the two Digit Number :88
+8  is biggest digit
+"""
+"""
+7.Write a program to accept a value from
+the user. If the value entered is 1 then print “You can
+go out and play” otherwise “You cannot go out and play”
+
+a=int(input("Enter the value :"))
+if a==1:
+    print("You can go out and play")
+else:
+    print("You cannot go out and play")
+#output
+Enter the value :1
+You can go out and play
+
+Enter the value :5
+You cannot go out and play
+"""
+"""
+8.Write a program to accept the choice from the user.
+If the choice is 1 print “The exam will be easy”,
+otherwise print “The exam will be difficult”.
+
+a= int(input("Enter the value :"))
+if a==1:
+    print("The exam will be easy")
+else :
+    print("The exam will be difficult")
+#output
+Enter the value :1
+The exam will be easy
+
+Enter the value :4
+The exam will be difficult
+"""
+
+"""
+9.Write a Python program that functions as a basic calculator.
+The program will prompt the user to input two numbers
+and a mathematical operation (+, -, x, /). It will
+then perform the selected operation and display the result
+on the screen.
+
+a=int(input("Enter the first number :"))
+b=int(input("Enter the second number :"))
+operator=str(input("Enter the mathematical operation (+, -, x, /) :"))
+if operator=="+" :
+    print(a+b)
+elif operator=="-":
+    print(a-b)
+elif operator=="*":
+    print(a*b)
+elif operator=="/":
+    print(a/b)
+else :
+    print("invalid operation")
+
+#output
+Enter the first number :5
+Enter the second number :4
+Enter the mathematical operation (+, -, x, /) :+
+9
+
+Enter the first number :5
+Enter the second number :4
+Enter the mathematical operation (+, -, x, /) :-
+1
+
+Enter the first number :5
+Enter the second number :4
+Enter the mathematical operation (+, -, x, /) :*
+20
+
+Enter the first number :5
+Enter the second number :4
+Enter the mathematical operation (+, -, x, /) :/
+1.25
+
+Enter the first number :7
+Enter the second number :8
+Enter the mathematical operation (+, -, x, /) :&
+invalid operation
+"""
+
+"""
+12.	A library charges fine for books returned late.
+To calculate the fine, define a class Library with the
+following .
+To input the number of days books were returned late.
+To calculate and print the fine based on the following
+condition:
+First five days 40 paisa per day 
+Six to ten days 65 paisa per day 
+above 10 days 80 paisa per day
+
+a=int(input("Enter the days :"))
+if a<=5:
+    print("First five days 40 paisa per day ","\nFine is:",a*40)
+elif a>5 and a<11 :
+    print("Six to ten days 65 paisa per day ","\nFine is :",a*65)
+else:
+    print("above 10 days 80 paisa per day","\nFine is :",a*80)        
+
+#output
+Enter the days :11
+above 10 days 80 paisa per day 
+Fine is : 880
+
+Enter the days :6
+Six to ten days 65 paisa per day  
+Fine is : 390
+
+Enter the days :5
+First five days 40 paisa per day  
+Fine is: 200
+
+"""
